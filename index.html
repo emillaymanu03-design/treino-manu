@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>M.Fit</title>
+<title>Emy.fit</title>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#0f2a4a">
+<meta name="theme-color" content="#63357e">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="M.Fit">
+<meta name="apple-mobile-web-app-title" content="Emy.fit">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Layout: coluna única mobile, cabeçalho marinho, menu inferior com botão central de treino */
-:root{--navy:#0f2a4a;--navy2:#1c4373;--sky:#8cc8f2;--skybg:#e8f4fd;--bg:#fff;--soft:#f3f5f8;--line:#e1e6ed;--muted:#5d6b7e;--ok:#1d7a52;--bad:#b3362f;
+/* Layout: coluna única mobile, cabeçalho roxo, menu inferior com botão central de treino */
+:root{--navy:#63357e;--navy2:#7d4a9c;--sky:#d8bcf2;--skybg:#f3eafb;--bg:#fff;--soft:#f6f3f8;--line:#e7e0ed;--muted:#6d5f7a;--ok:#1d7a52;--bad:#b3362f;
 --disp:'Barlow Semi Condensed',system-ui,sans-serif;--body:'Figtree',system-ui,sans-serif;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 html.big{font-size:112.5%}
-body{background:var(--bg);color:var(--navy);font:400 .95rem/1.45 var(--body);padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+body{background:var(--bg);color:#2e1a3b;font:400 .95rem/1.45 var(--body);padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 body.resting{padding-bottom:calc(240px + env(safe-area-inset-bottom))}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;border:0;background:none}
@@ -107,25 +107,25 @@ nav button{height:64px;display:flex;flex-direction:column;align-items:center;jus
 nav button.on{color:var(--navy);box-shadow:inset 0 3px 0 var(--navy)}
 nav .go span{width:54px;height:54px;margin-top:-26px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;border:4px solid var(--sky)}
 svg.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-#rest{position:fixed;left:8px;right:8px;bottom:calc(72px + env(safe-area-inset-bottom));max-width:704px;margin:auto;background:var(--navy);color:#fff;border-radius:16px;padding:12px;z-index:7;box-shadow:0 8px 28px #0f2a4a55}
+#rest{position:fixed;left:8px;right:8px;bottom:calc(72px + env(safe-area-inset-bottom));max-width:704px;margin:auto;background:var(--navy);color:#fff;border-radius:16px;padding:12px;z-index:7;box-shadow:0 8px 28px #2e1a3b55}
 #rest .btn{background:var(--navy2);min-height:38px;padding:4px 8px;font-size:.82rem;flex:1}
 #rest.end{background:var(--sky);color:var(--navy)}
 #rest.end .btn{background:var(--navy);color:#fff}
 #rest .clock{font-size:2.8rem}
-.overlay{position:fixed;inset:0;background:#0f2a4a80;z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.overlay{position:fixed;inset:0;background:#2e1a3b80;z-index:20;display:flex;align-items:flex-end;justify-content:center}
 .sheet{background:#fff;width:100%;max-width:720px;max-height:92%;border-radius:18px 18px 0 0;display:flex;flex-direction:column}
 .sheet>.top{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line)}
 .sheet>.body{overflow-y:auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px}
 #dialog{align-items:center;padding:16px;z-index:30}
 #dialog .sheet{border-radius:16px;max-width:420px;padding:18px;gap:12px;overflow-y:auto}
 #toast{position:fixed;top:calc(68px + env(safe-area-inset-top));left:16px;right:16px;max-width:520px;margin:auto;z-index:40;display:flex;flex-direction:column;gap:6px;pointer-events:none}
-#toast div{background:var(--skybg);border:1px solid var(--sky);border-radius:12px;padding:11px 14px;font-weight:600;box-shadow:0 6px 20px #0f2a4a30}
+#toast div{background:var(--skybg);border:1px solid var(--sky);border-radius:12px;padding:11px 14px;font-weight:600;box-shadow:0 6px 20px #2e1a3b30}
 .chart{width:100%;height:auto;display:block}
 .chart text{font:600 11px var(--body);fill:var(--muted)}
 .banner{background:#fff1d6;border-radius:12px;padding:10px 12px;font-size:.85rem}
 [hidden]{display:none!important}
-/* cardio: roxo próprio, separado do azul da musculação */
-:root{--cardio:#6b3fc4;--cardiodk:#4a2894;--cardiobg:#f1ecfb;--cardiolt:#d9cbfa}
+/* cardio: verde-água, separado do roxo da musculação */
+:root{--cardio:#0f766e;--cardiodk:#0b5750;--cardiobg:#e6f5f2;--cardiolt:#a7e3d8}
 nav div{grid-template-columns:repeat(6,1fr)}
 nav button{position:relative;white-space:nowrap;letter-spacing:-.01em}
 @media(max-width:380px){nav button{font-size:.6rem}}
@@ -158,7 +158,7 @@ nav .dot{position:absolute;top:10px;left:calc(50% + 9px);width:9px;height:9px;bo
 .cscroll{flex:1;min-width:0;overflow-x:auto;direction:rtl}
 .cplot{direction:ltr;display:flex;gap:2px;padding:0 16px 2px}
 .ccol{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;padding:0}
-.ctrack{width:100%;height:140px;padding-top:14px;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(var(--line),var(--line)) 0 14px/100% 1px no-repeat,linear-gradient(var(--line),var(--line)) 0 77px/100% 1px no-repeat,linear-gradient(#b9c3d1,#b9c3d1) 0 100%/100% 1px no-repeat}
+.ctrack{width:100%;height:140px;padding-top:14px;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(var(--line),var(--line)) 0 14px/100% 1px no-repeat,linear-gradient(var(--line),var(--line)) 0 77px/100% 1px no-repeat,linear-gradient(#c8bcd3,#c8bcd3) 0 100%/100% 1px no-repeat}
 .ctrack i{display:block;position:relative;width:100%;max-width:24px;border-radius:4px 4px 0 0;background:var(--cardio)}
 .ctrack b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font:600 .7rem var(--body);color:var(--muted)}
 .ccol.sel i,.ccol:hover i{background:var(--cardiodk)}
@@ -184,11 +184,16 @@ summary{cursor:pointer;font-weight:600}
 body.locked{padding-bottom:0}
 body.locked>header,body.locked>main,body.locked>nav,body.locked>#rest{display:none}
 button,nav{-webkit-tap-highlight-color:transparent}
+.daytotal{border-color:var(--sky);gap:6px}
+.dtsum{font:700 2.2rem/1.1 var(--disp);font-variant-numeric:tabular-nums}
+.daytotal .grid2 b{display:block;font:700 1.25rem/1.2 var(--disp);font-variant-numeric:tabular-nums}
+.daytotal .grid2 span{font-size:.75rem;color:var(--muted)}
+.dtk b{color:#0b5750}
 </style>
 </head>
 <body class="locked">
 <div id="auth"></div>
-<header><div class="hrow"><h1><span class="brand">M<i>.</i>Fit</span><span id="title"></span></h1><span id="sync" role="status"></span>
+<header><div class="hrow"><h1><span class="brand">Emy<i>.</i>fit</span><span id="title"></span></h1><span id="sync" role="status"></span>
 <button data-act="go" data-v="historico" aria-label="Histórico" id="bHist"></button><button data-act="go" data-v="ajustes" aria-label="Ajustes" id="bCfg"></button></div></header>
 <main id="main"></main>
 <div id="rest" hidden></div>
@@ -353,7 +358,7 @@ const between=(a,b)=>sessions().filter(s=>s.date>=a&&s.date<=b);
 
 /* ===== gráficos ===== */
 function lineChart(pts,label,theme){
-  const C=theme||{line:'#0f2a4a',fill:'#8cc8f2',end:'#8cc8f2'},dots=!theme||pts.length<=20;
+  const C=theme||{line:'#63357e',fill:'#d8bcf2',end:'#a96fd4'},dots=!theme||pts.length<=20;
   if(!pts.length)return '<p class="muted">Ainda não há dados para o gráfico.</p>';
   const W=340,H=170,L=40,R=14,T=22,B=24;
   let lo=Math.min(...pts.map(p=>p.y)),hi=Math.max(...pts.map(p=>p.y));
@@ -364,7 +369,7 @@ function lineChart(pts,label,theme){
   const path=pts.map((p,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(p.y).toFixed(1)).join('');
   const idx=[...new Set([0,Math.floor((pts.length-1)/2),pts.length-1])];
   return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}">
-  ${[hi,(hi+lo)/2,lo].map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#e1e6ed"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${nf(Math.round(v*10)/10)}</text>`).join('')}
+  ${[hi,(hi+lo)/2,lo].map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#e7e0ed"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${nf(Math.round(v*10)/10)}</text>`).join('')}
   <path d="${path}L${x(pts.length-1)} ${H-B}L${x(0)} ${H-B}Z" fill="${C.fill}" opacity="${theme?'.12':'.25'}"/>
   <path d="${path}" fill="none" stroke="${C.line}" stroke-width="2.5" stroke-linejoin="round"/>
   ${pts.map((p,i)=>!dots&&i<pts.length-1?'':`<circle cx="${x(i)}" cy="${y(p.y)}" r="${i===pts.length-1?5:3}" fill="${i===pts.length-1?C.end:C.line}" stroke="${C.line}" stroke-width="1.5"><title>${brs(p.x)}: ${nf(p.y)}</title></circle>`).join('')}
@@ -375,7 +380,7 @@ function barChart(items,label){
   const W=340,H=150,T=18,B=20,max=Math.max(...items.map(i=>i.v)),bw=(W-8)/items.length;
   return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}">${items.map((it,i)=>{
     const h=(H-T-B)*it.v/max,cx=4+i*bw+bw/2;
-    return `<rect x="${cx-bw*.33}" y="${H-B-h}" width="${bw*.66}" height="${Math.max(h,1)}" rx="3" fill="${it.v?'#1c4373':'#e1e6ed'}"/>
+    return `<rect x="${cx-bw*.33}" y="${H-B-h}" width="${bw*.66}" height="${Math.max(h,1)}" rx="3" fill="${it.v?'#7d4a9c':'#e7e0ed'}"/>
     ${it.v&&items.length<=14?`<text x="${cx}" y="${H-B-h-4}" text-anchor="middle">${esc(it.t??nf(it.v))}</text>`:''}
     <text x="${cx}" y="${H-5}" text-anchor="middle">${esc(it.l)}</text>`}).join('')}</svg>`;
 }
@@ -446,7 +451,7 @@ VIEWS.inicio=()=>{
   if(a)hero=`<div class="card hero"><span class="muted">Treino em andamento</span><h3>${esc(a.letter?a.letter+' — ':'')}${esc(a.workoutName)}</h3><span class="clock" data-timer="workout">${clock(workoutSecs(a))}</span>${btn('go','Continuar treino','','data-v="treino"')}</div>`;
   else if(nx)hero=`<div class="card hero"><span class="muted">${nx.today?'Treino de hoje':'Próximo treino da sequência'}</span><div class="row"><span class="letter">${esc(nx.w.letter)}</span><div class="grow"><h3>${esc(nx.w.name)}</h3><span class="muted">${esc([nx.w.groups,countEx(nx.w.exercises.length)].filter(Boolean).join(' · '))}</span></div></div>${btn('start','Iniciar treino','',`data-f="${nx.f.id}" data-w="${nx.w.id}"`)}</div>`;
   else hero=`<div class="card hero"><h3>Comece pela sua ficha</h3><p class="muted">${PWA?'Cadastre seus treinos e exercícios.':'Importe a ficha da academia ou cadastre os exercícios.'}</p>${PWA?'':btn('import','Importar PDF ou foto')}${btn('newFicha','Criar ficha manualmente')}${list.length?'':btn('demo','Ver com dados de demonstração')}</div>`;
-  return `<div><h2>${hi}${c.name?', '+esc(c.name):''}!</h2><p class="muted">Boas-vindas ao M.Fit.</p></div>${hero}
+  return `<div><h2>${hi}${c.name?', '+esc(c.name):''}!</h2><p class="muted">Boas-vindas ao Emy.fit.</p></div>${hero}
   <div class="grid2"><div class="card">${stat(mt.n,'treinos no mês')}</div><div class="card">${stat(mt.sec?dur(mt.sec):'0min','na academia no mês')}</div></div>
   <div class="card"><div class="row between"><h3>Frequência da semana</h3><span class="pill">${wk} de 7 dias</span></div><div class="week">${days.map(d=>`<div><i class="${list.some(s=>s.date===d)?'on':''} ${d===today()?'today':''}"></i>${'DSTQQSS'[dateOf(d).getDay()]} ${d.slice(8)}</div>`).join('')}</div></div>
   <div class="card"><h3>Último treino</h3>${last?`<button class="item" data-act="session" data-id="${last.id}"><span class="letter">${esc(last.letter||'✓')}</span><span class="grow"><b>${esc(last.workoutName)}</b><br><span class="muted">${br(last.date)} · ${dur(last.durationSec)} · ${countEx(performed(last).length)}</span></span></button>`:'<p class="muted">Nenhum treino registrado ainda.</p>'}</div>
@@ -556,7 +561,7 @@ VIEWS.calendario=()=>{
   const cl=cardios().filter(c=>c.date.startsWith(UI.month)),ac=activeCardio(),cDay=ac?ymd(new Date(ac.start)):'';
   return `<div class="row between"><button class="ib" aria-label="Mês anterior" data-act="month" data-d="-1">‹</button><h2>${MONTHS[mo-1]} ${y}</h2><button class="ib" aria-label="Próximo mês" data-act="month" data-d="1">›</button></div>
   <div class="cal">${heads.map(h=>`<span>${h}</span>`).join('')}${'<span></span>'.repeat(off)}${Array.from({length:n},(_,i)=>{const d=UI.month+'-'+pad(i+1),ss=list.filter(s=>s.date===d);const going=d===liveDay,marks=[...ss.map(s=>s.letter||'✓'),...(going?['▶']:[])],hasC=cl.some(c=>c.date===d)||d===cDay;return `<button class="${going?'live':ss.length?'on':hasC?'cd':''} ${d===today()?'today':''}" data-act="day" data-d="${d}" aria-label="${br(d)}${ss.length?', com treino concluído':''}${going?', treino em andamento':''}${hasC?', com cardio':''}">${i+1}${marks.length?`<small>${esc(marks.join(' '))}</small>`:''}${hasC?'<em aria-hidden="true"></em>':''}</button>`}).join('')}</div>
-  <p class="muted">Azul-marinho: treino concluído. Roxo: cardio (traço roxo quando há os dois). Borda tracejada: treino em andamento.</p>
+  <p class="muted">Roxo: treino concluído. Verde-água: cardio (traço verde-água quando há os dois). Borda tracejada: treino em andamento.</p>
   <h3>Musculação no mês</h3><div class="grid3"><div class="card">${stat(t.days,'dias de treino')}</div><div class="card">${stat(dur(t.sec),'tempo no mês')}</div><div class="card">${stat(dur(t.avg),'média')}</div></div>
   <h3 class="ctitle">Cardio no mês</h3><div class="grid3"><div class="card cbox">${stat(new Set(cl.map(c=>c.date)).size,'dias com cardio')}</div><div class="card cbox">${stat(cdur(Math.round(cSum(cl)/60)*60),'tempo de cardio')}</div><div class="card cbox">${stat(cl.length,'sessões')}</div></div>
   ${btn('manual','Registrar treino anterior','sec',`data-d="${today()}"`)}${btn('cManual','Registrar cardio','csec',`data-d="${today()}"`)}`;
@@ -565,8 +570,7 @@ A.month=el=>{const d=dateOf(UI.month+'-01');d.setMonth(d.getMonth()+ +el.dataset
 A.day=el=>{const d=el.dataset.d;openSheet({title:br(d),render:()=>{const ss=sessions().filter(s=>s.date===d);
   const a=active(),going=a&&ymd(new Date(a.start))===d;
   const cs=cardiosOn(d),ac=activeCardio(),cGoing=ac&&ymd(new Date(ac.start))===d,t=totals(ss),future=d>today();
-  /* os dois tempos aparecem lado a lado e nunca são somados */
-  const sum=ss.length||cs.length?`<div class="grid2"><div class="card">${stat(t.avg==null?'—':dur(t.sec),'tempo de musculação')}</div><div class="card cbox">${stat(cs.length?cdur(cSum(cs)):'—','tempo de cardio')}</div></div>`:'';
+  const sum=ss.length||cs.length||going||cGoing?dayTotalCard(d):'';
   return sum+'<h3>Musculação</h3>'+(going?liveCard(a):'')+ss.map(s=>`<div class="card"><h3>${esc(sTitle(s))}</h3><span class="muted">Concluído · ${br(s.date)}</span>${sessionBody(s)}</div>`).join('')+(ss.length||going?'':'<p class="muted">Nenhum treino de musculação neste dia.</p>')+(future?'':btn('manual','Registrar treino neste dia','block',`data-d="${d}"`)+btn('mark','Só marcar presença','sec block',`data-d="${d}"`))+
   '<h3 class="ctitle">Cardio</h3>'+(cGoing?cardioBanner(ac):'')+(dayCardio(d)||(cGoing?'':'<p class="muted">Nenhum cardio neste dia.</p>'))+(future?'<p class="muted">Dia futuro.</p>':btn('cManual','Registrar cardio neste dia','csec block',`data-d="${d}"`))}})};
 function liveCard(a){
@@ -805,7 +809,7 @@ function tick(){
 }
 /* ===== cardio: registros próprios, separados da musculação ===== */
 const CARDIO_TYPES=['Caminhada na esteira','Corrida na esteira','Caminhada ao ar livre','Corrida ao ar livre','Bicicleta ergométrica','Bicicleta ao ar livre','Elíptico','Dança','Jump','Escada','Outro'];
-const CC={line:'#6b3fc4',fill:'#6b3fc4',end:'#cfbdf7',zero:true};
+const CC={line:'#0f766e',fill:'#0f766e',end:'#99d9cd',zero:true};
 Object.assign(UI,{ctab:'timer',cnew:{type:'',name:''},cfilt:{type:'',month:''},climit:20,cperiod:'mes',ctype:'',cgran:'',cfrom:'',cto:''});
 
 const cardios=()=>all('cardio').sort((a,b)=>b.date.localeCompare(a.date)||(b.start||0)-(a.start||0));
@@ -1142,13 +1146,13 @@ function tables(){
 const demoNote=()=>[...all('fichas'),...all('sessions')].some(d=>d.demo)?'-COM-DEMONSTRACAO':'';
 A.xlsx=async()=>{try{toast('Gerando a planilha…',2000);await loadScript(CDN+'xlsx/0.18.5/xlsx.full.min.js');const X=window.XLSX,wb=X.utils.book_new();
   for(const[n,h,r]of tables()){const ws=X.utils.aoa_to_sheet([h,...r]);ws['!cols']=h.map(x=>({wch:Math.max(12,x.length+2)}));X.utils.book_append_sheet(wb,ws,n)}
-  await save(`mfit-treinos-${today()}${demoNote()}.xlsx`,X.write(wb,{type:'array',bookType:'xlsx'}))}catch(e){toast('Não consegui gerar o Excel. Verifique a conexão.')}};
+  await save(`emyfit-treinos-${today()}${demoNote()}.xlsx`,X.write(wb,{type:'array',bookType:'xlsx'}))}catch(e){toast('Não consegui gerar o Excel. Verifique a conexão.')}};
 A.pdf=async()=>{try{toast('Gerando o PDF…',2000);await loadScript(CDN+'jspdf/2.5.1/jspdf.umd.min.js');await loadScript(CDN+'jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js');
   const doc=new window.jspdf.jsPDF({orientation:'landscape'});const clean=v=>String(v??'').replace(/[—–]/g,'-').replace(/→/g,'->');
-  doc.setFontSize(16);doc.text('M.Fit - '+br(today())+(demoNote()?' (contém dados de demonstração)':''),14,14);let y=24;
+  doc.setFontSize(16);doc.text('Emy.fit - '+br(today())+(demoNote()?' (contém dados de demonstração)':''),14,14);let y=24;
   for(const[n,h,r]of tables()){if(!r.length)continue;if(y>180){doc.addPage();y=16}doc.setFontSize(12);doc.text(n,14,y);doc.autoTable({startY:y+3,head:[h.map(clean)],body:r.map(x=>x.map(clean)),styles:{fontSize:8},headStyles:{fillColor:[15,42,74]}});y=doc.lastAutoTable.finalY+10}
-  await save(`mfit-treinos-${today()}${demoNote()}.pdf`,doc.output('arraybuffer'))}catch(e){toast('Não consegui gerar o PDF. Verifique a conexão.')}};
-A.backup=()=>save(`mfit-backup-${today()}.json`,JSON.stringify({app:'mfit',version:1,data:S.data}));
+  await save(`emyfit-treinos-${today()}${demoNote()}.pdf`,doc.output('arraybuffer'))}catch(e){toast('Não consegui gerar o PDF. Verifique a conexão.')}};
+A.backup=()=>save(`emyfit-backup-${today()}.json`,JSON.stringify({app:'mfit',version:1,data:S.data}));
 async function restore(file){
   try{
     const b=JSON.parse(await file.text());if(!['mfit','diario-treino'].includes(b.app)||!b.data)throw 0;
@@ -1330,7 +1334,7 @@ function askName(){
   const loaded=Sync.mode==='local'||Sync.seen.size===COLS.length;
   if(namePrompted||!loaded||cfg().name||cfg().askedName||sheets.length)return;
   namePrompted=true;
-  openSheet({title:'Boas-vindas ao M.Fit',model:{v:''},render:m=>'<p>Como podemos te chamar?</p>'+field('Seu nome','v',m.v,'maxlength="40" autocomplete="given-name"')+btn('submit','Salvar e começar','block')+btn('skipName','Agora não','line'),
+  openSheet({title:'Boas-vindas ao Emy.fit',model:{v:''},render:m=>'<p>Como podemos te chamar?</p>'+field('Seu nome','v',m.v,'maxlength="40" autocomplete="given-name"')+btn('submit','Salvar e começar','block')+btn('skipName','Agora não','line'),
     submit(m){if(!m.v.trim())return toast('Digite seu nome.');setCfg({name:m.v.trim(),askedName:true});closeSheet();render()}});
 }
 A.skipName=()=>{setCfg({askedName:true});closeSheet()};
@@ -1353,7 +1357,7 @@ render=function(){if(Auth.ok)baseRender()};
 const input=(id,label,type,auto,extra='')=>`<label>${label}<input id="${id}" name="${id}" type="${type}" autocomplete="${auto}" required ${extra}></label>`;
 function authScreen(){
   const has=!!Auth.account;
-  $('#auth').innerHTML=`<div class="authhead"><span class="brand">M<i>.</i>Fit</span><span>${has?'Que bom ter você de volta.':'Seu diário de treino, no seu celular.'}</span></div>
+  $('#auth').innerHTML=`<div class="authhead"><span class="brand">Emy<i>.</i>fit</span><span>${has?'Que bom ter você de volta.':'Seu diário de treino, no seu celular.'}</span></div>
   <div class="authbody"><div id="installslot">${installBox()}</div>
   <form id="authform" novalidate><h2>${has?'Entrar':'Criar sua conta'}</h2>
   ${has?'':input('a-name','Seu nome','text','given-name','maxlength="40"')}
@@ -1416,14 +1420,14 @@ A.password=()=>openSheet({title:'Alterar senha',model:{old:'',a:'',b:''},render:
 let offlineReady=false;
 A.shareApp=async()=>{
   const url=location.origin+location.pathname.replace(/index\.html$/,'');
-  if(navigator.share){try{await navigator.share({title:'M.Fit',text:'M.Fit: app para registrar treinos. Abra no celular e crie a sua própria conta.',url});return}catch(e){if(e.name==='AbortError')return}}
+  if(navigator.share){try{await navigator.share({title:'Emy.fit',text:'Emy.fit: app para registrar treinos. Abra no celular e crie a sua própria conta.',url});return}catch(e){if(e.name==='AbortError')return}}
   try{await navigator.clipboard.writeText(url);toast('Link copiado. Cole na conversa para enviar.')}
-  catch(e){openSheet({title:'Link do M.Fit',render:()=>`<p style="word-break:break-all;user-select:all">${esc(url)}</p><p class="muted">Copie e envie.</p>`})}
+  catch(e){openSheet({title:'Link do Emy.fit',render:()=>`<p style="word-break:break-all;user-select:all">${esc(url)}</p><p class="muted">Copie e envie.</p>`})}
 };
 const baseSettings=VIEWS.ajustes;
 VIEWS.ajustes=()=>`<div class="card"><h3>Conta neste aparelho</h3><p>Usuário: <b>${esc(Auth.account.username)}</b></p>${btn('password','Alterar senha','line')}${btn('logout','Sair da conta','bad')}</div>
-  <div class="card"><h3>Compartilhar o app</h3><p class="muted">Envia só o endereço do M.Fit. Seus dados não vão junto: cada pessoa cria a própria conta no celular dela.</p>${btn('shareApp','Compartilhar o M.Fit','sec')}</div>
-  ${installBox()}${baseSettings()}<p class="muted">M.Fit · ${offlineReady?'pronto para usar sem internet':'preparando o uso sem internet (abra uma vez conectado)'}</p>`;
+  <div class="card"><h3>Compartilhar o app</h3><p class="muted">Envia só o endereço do Emy.fit. Seus dados não vão junto: cada pessoa cria a própria conta no celular dela.</p>${btn('shareApp','Compartilhar o Emy.fit','sec')}</div>
+  ${installBox()}${baseSettings()}<p class="muted">Emy.fit · ${offlineReady?'pronto para usar sem internet':'preparando o uso sem internet (abra uma vez conectado)'}</p>`;
 
 /* instalação */
 let installEvent=null;
@@ -1431,7 +1435,7 @@ const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator
 const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 function installBox(){
   if(standalone())return '';
-  const how=installEvent?btn('install','Instalar M.Fit no celular','sec block'):isIOS()
+  const how=installEvent?btn('install','Instalar Emy.fit no celular','sec block'):isIOS()
     ?`<p><b>Para instalar no iPhone:</b> abra este endereço no Safari, toque em Compartilhar e depois em “Adicionar à Tela de Início”.</p><p class="muted">${ONLINE?'Depois de instalar, entre com seu e-mail e senha.':'Instale antes de criar a conta: no iPhone, o app instalado guarda os dados separado do Safari.'}</p>`
     :'<p><b>Para instalar:</b> abra o menu do navegador e toque em “Instalar app” ou “Adicionar à tela inicial”.</p>';
   return `<div class="card tint">${how}</div>`;
@@ -1439,7 +1443,7 @@ function installBox(){
 A.install=async()=>{if(!installEvent)return;installEvent.prompt();await installEvent.userChoice;installEvent=null;redraw()};
 const redraw=()=>{if(Auth.ok)render();else{const b=$('#installslot');if(b)b.innerHTML=installBox()}};
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvent=e;redraw()});
-addEventListener('appinstalled',()=>{installEvent=null;redraw();toast('M.Fit instalado.')});
+addEventListener('appinstalled',()=>{installEvent=null;redraw();toast('Emy.fit instalado.')});
 
 /* arquivos: exportação sem depender de internet */
 const MIME={xlsx:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',pdf:'application/pdf',json:'application/json'};
@@ -1478,18 +1482,18 @@ function workbook(sheetsData){
     ...sheetsData.map((s,i)=>[`xl/worksheets/sheet${i+1}.xml`,sheet(s)])
   ]);
 }
-A.xlsx=async()=>{try{await save(`mfit-treinos-${today()}${demoNote()}.xlsx`,workbook(tables()))}catch(e){toast('Não consegui gerar o Excel.')}};
+A.xlsx=async()=>{try{await save(`emyfit-treinos-${today()}${demoNote()}.xlsx`,workbook(tables()))}catch(e){toast('Não consegui gerar o Excel.')}};
 let pdfLib=null;
 const loadPdf=()=>pdfLib||=new Promise((ok,no)=>{const s=document.createElement('script');s.src='./pdf-lib.min.js';s.onload=()=>ok(window.PDFLib);s.onerror=()=>{pdfLib=null;s.remove();no()};document.head.append(s)});
 async function makePdf(){
   const{PDFDocument,StandardFonts,rgb}=await loadPdf(),doc=await PDFDocument.create();
   const font=await doc.embedFont(StandardFonts.Helvetica),bold=await doc.embedFont(StandardFonts.HelveticaBold);
-  const navy=rgb(.06,.16,.29),line=rgb(.88,.9,.93),W=842,H=595,M=28,F=8;
+  const navy=rgb(.39,.21,.49),line=rgb(.91,.88,.93),W=842,H=595,M=28,F=8;
   const clean=v=>String(v??'').replace(/[—–]/g,'-').replace(/→/g,'->').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g,' ').replace(/[^\x20-\x7E\xA0-\xFF]/g,'?');
   let page,y;const add=()=>{page=doc.addPage([W,H]);y=H-M};add();
   const text=(t,x,yy,size,f=font,color=navy)=>page.drawText(t,{x,y:yy,size,font:f,color});
   const wrap=(v,w,f)=>{const out=[];let cur='';for(let word of clean(v).split(' ')){const t=cur?cur+' '+word:word;if(f.widthOfTextAtSize(t,F)<=w){cur=t;continue}if(cur)out.push(cur);while(f.widthOfTextAtSize(word,F)>w){let n=word.length-1;while(n>1&&f.widthOfTextAtSize(word.slice(0,n),F)>w)n--;out.push(word.slice(0,n));word=word.slice(n)}cur=word}out.push(cur);return out};
-  text(clean('M.Fit - '+br(today())+(demoNote()?' (contém dados de demonstração)':'')),M,y-14,16,bold);y-=34;
+  text(clean('Emy.fit - '+br(today())+(demoNote()?' (contém dados de demonstração)':'')),M,y-14,16,bold);y-=34;
   for(const[title,h,rows]of tables()){
     if(!rows.length)continue;
     const weight=h.map((v,i)=>Math.min(32,Math.max(7,v.length,...rows.slice(0,200).map(r=>String(r[i]??'').length)))),sum=weight.reduce((a,b)=>a+b,0),ws=weight.map(w=>(W-2*M)*w/sum);
@@ -1505,7 +1509,7 @@ async function makePdf(){
   }
   return doc.save();
 }
-A.pdf=async()=>{try{toast('Gerando o PDF…',2000);await save(`mfit-treinos-${today()}${demoNote()}.pdf`,await makePdf())}catch(e){toast('Não consegui gerar o PDF.')}};
+A.pdf=async()=>{try{toast('Gerando o PDF…',2000);await save(`emyfit-treinos-${today()}${demoNote()}.pdf`,await makePdf())}catch(e){toast('Não consegui gerar o PDF.')}};
 
 /* partida */
 document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='authform')submitAuth()});
@@ -1527,8 +1531,27 @@ if('serviceWorker' in navigator){
     const session=await meta.get('session')||sessionStorage.getItem('mfit-session');
     if(Auth.account&&session===Auth.account.id)await enter();else authScreen();
   }catch(e){
-    $('#auth').innerHTML=`<div class="authhead"><span class="brand">M<i>.</i>Fit</span></div><div class="authbody"><p class="banner">${e.message==='insecure'?'Abra o M.Fit por um endereço https. Abrir o arquivo direto no celular não permite instalar nem entrar.':'Este navegador bloqueou o armazenamento do aparelho. Saia da navegação anônima e abra de novo.'}</p></div>`;
+    $('#auth').innerHTML=`<div class="authhead"><span class="brand">Emy<i>.</i>fit</span></div><div class="authbody"><p class="banner">${e.message==='insecure'?'Abra o Emy.fit por um endereço https. Abrir o arquivo direto no celular não permite instalar nem entrar.':'Este navegador bloqueou o armazenamento do aparelho. Saia da navegação anônima e abra de novo.'}</p></div>`;
   }
 })();
+/* ===== tempo total do dia: musculação + cardio (inclui o que está em andamento) ===== */
+function dayTimes(d){
+  const a=active(),c=activeCardio(),on=x=>x&&ymd(new Date(x.start))===d;
+  const m=Math.round(sessions().filter(s=>s.date===d).reduce((t,s)=>t+(s.durationSec||0),0)+(on(a)?workoutSecs(a):0));
+  const k=Math.round(cSum(cardiosOn(d))+(on(c)?workoutSecs(c):0));
+  return {m,k,total:m+k,going:!!(on(a)||on(c))};
+}
+function dayTotalCard(d){
+  const t=dayTimes(d),v=k=>`<b data-k="${k}">${cdur(t[k])}</b>`;
+  return `<div class="card daytotal" data-daytotal="${d}"><span class="muted">${d===today()?'Tempo total de treino hoje':'Tempo total de treino no dia'}</span><span class="dtsum">${v('total')}</span>
+  <div class="grid2"><div class="dtm">${v('m')}<span>Musculação</span></div><div class="dtk">${v('k')}<span>Cardio</span></div></div>${t.going?'<span class="muted">Inclui a atividade em andamento.</span>':''}</div>`;
+}
+setInterval(()=>document.querySelectorAll('[data-daytotal]').forEach(el=>{
+  const t=dayTimes(el.dataset.daytotal);
+  el.querySelectorAll('[data-k]').forEach(b=>{const s=cdur(t[b.dataset.k]);if(b.textContent!==s)b.textContent=s});
+}),500);
+const homeNoTotal=VIEWS.inicio;
+VIEWS.inicio=()=>{const h=homeNoTotal(),mark='<div class="grid2"><div class="card">',i=h.indexOf(mark),card=dayTotalCard(today());
+  return i<0?h+card:h.slice(0,i)+card+h.slice(i)};
 </script>
 </body></html>
