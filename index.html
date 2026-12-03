@@ -125,7 +125,7 @@ svg.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;strok
 .banner{background:#fff1d6;border-radius:12px;padding:10px 12px;font-size:.85rem}
 [hidden]{display:none!important}
 /* cardio: verde-água, separado do roxo da musculação */
-:root{--cardio:#0f766e;--cardiodk:#0b5750;--cardiobg:#e6f5f2;--cardiolt:#a7e3d8}
+:root{--cardio:#1a8f83;--cardiodk:#0d6b62;--cardiobg:#e6f5f2;--cardiolt:#a7e3d8}
 nav div{grid-template-columns:repeat(6,1fr)}
 nav button{position:relative;white-space:nowrap;letter-spacing:-.01em}
 @media(max-width:380px){nav button{font-size:.6rem}}
@@ -188,13 +188,14 @@ button,nav{-webkit-tap-highlight-color:transparent}
 .dtsum{font:700 2.2rem/1.1 var(--disp);font-variant-numeric:tabular-nums}
 .daytotal .grid2 b{display:block;font:700 1.25rem/1.2 var(--disp);font-variant-numeric:tabular-nums}
 .daytotal .grid2 span{font-size:.75rem;color:var(--muted)}
-.dtk b{color:#0b5750}
-.week i.cd{background:#0f766e}
-.week i.on.cd{background:linear-gradient(135deg,#63357e 50%,#0f766e 50%)}
+.dtk b{color:#0d6b62}
+.chero .muted{opacity:1}
+.week i.cd{background:#1a8f83}
+.week i.on.cd{background:linear-gradient(135deg,#63357e 50%,#1a8f83 50%)}
 .wkleg{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px}
 .wkleg .lg{display:inline-block;width:14px;height:14px;border-radius:4px;margin:0}
-.wkleg .m{background:#63357e}.wkleg .k{background:#0f766e;margin-left:6px}
-.wkleg .mk{background:linear-gradient(135deg,#63357e 50%,#0f766e 50%);margin-left:6px}
+.wkleg .m{background:#63357e}.wkleg .k{background:#1a8f83;margin-left:6px}
+.wkleg .mk{background:linear-gradient(135deg,#63357e 50%,#1a8f83 50%);margin-left:6px}
 </style>
 </head>
 <body class="locked">
@@ -815,7 +816,7 @@ function tick(){
 }
 /* ===== cardio: registros próprios, separados da musculação ===== */
 const CARDIO_TYPES=['Caminhada na esteira','Corrida na esteira','Caminhada ao ar livre','Corrida ao ar livre','Bicicleta ergométrica','Bicicleta ao ar livre','Elíptico','Dança','Jump','Escada','Outro'];
-const CC={line:'#0f766e',fill:'#0f766e',end:'#99d9cd',zero:true};
+const CC={line:'#1a8f83',fill:'#1a8f83',end:'#99d9cd',zero:true};
 Object.assign(UI,{ctab:'timer',cnew:{type:'',name:''},cfilt:{type:'',month:''},climit:20,cperiod:'mes',ctype:'',cgran:'',cfrom:'',cto:''});
 
 const cardios=()=>all('cardio').sort((a,b)=>b.date.localeCompare(a.date)||(b.start||0)-(a.start||0));
