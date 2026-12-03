@@ -189,6 +189,12 @@ button,nav{-webkit-tap-highlight-color:transparent}
 .daytotal .grid2 b{display:block;font:700 1.25rem/1.2 var(--disp);font-variant-numeric:tabular-nums}
 .daytotal .grid2 span{font-size:.75rem;color:var(--muted)}
 .dtk b{color:#0b5750}
+.week i.cd{background:#0f766e}
+.week i.on.cd{background:linear-gradient(135deg,#63357e 50%,#0f766e 50%)}
+.wkleg{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px}
+.wkleg .lg{display:inline-block;width:14px;height:14px;border-radius:4px;margin:0}
+.wkleg .m{background:#63357e}.wkleg .k{background:#0f766e;margin-left:6px}
+.wkleg .mk{background:linear-gradient(135deg,#63357e 50%,#0f766e 50%);margin-left:6px}
 </style>
 </head>
 <body class="locked">
@@ -444,7 +450,7 @@ VIEWS.inicio=()=>{
   const c=cfg(),a=active(),nx=nextWorkout(),list=sessions(),last=list[0];
   const h=new Date().getHours(),hi=h<12?'Bom dia':h<18?'Boa tarde':'Boa noite';
   const mon=today().slice(0,7),mt=totals(list.filter(s=>s.date.startsWith(mon)));
-  const ws=weekStartOf(new Date()),days=Array.from({length:7},(_,i)=>ymd(addDays(ws,i))),wk=days.filter(d=>list.some(s=>s.date===d)).length;
+  const ws=weekStartOf(new Date()),days=Array.from({length:7},(_,i)=>ymd(addDays(ws,i))),kd=new Set(all('cardio').map(c=>c.date)),wk=days.filter(d=>list.some(s=>s.date===d)||kd.has(d)).length;
   const evo=catalog().map(e=>{const h=pastOf(e.exId).filter(x=>maxLoad(x.e)!=null);return h.length>1?{e,from:maxLoad(h.at(-1).e),to:maxLoad(h[0].e),date:h[0].s.date}:null}).filter(Boolean).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,4);
   const prs=recordEvents().slice(0,3);
   let hero;
@@ -453,7 +459,7 @@ VIEWS.inicio=()=>{
   else hero=`<div class="card hero"><h3>Comece pela sua ficha</h3><p class="muted">${PWA?'Cadastre seus treinos e exercícios.':'Importe a ficha da academia ou cadastre os exercícios.'}</p>${PWA?'':btn('import','Importar PDF ou foto')}${btn('newFicha','Criar ficha manualmente')}${list.length?'':btn('demo','Ver com dados de demonstração')}</div>`;
   return `<div><h2>${hi}${c.name?', '+esc(c.name):''}!</h2><p class="muted">Boas-vindas ao Emy.fit.</p></div>${hero}
   <div class="grid2"><div class="card">${stat(mt.n,'treinos no mês')}</div><div class="card">${stat(mt.sec?dur(mt.sec):'0min','na academia no mês')}</div></div>
-  <div class="card"><div class="row between"><h3>Frequência da semana</h3><span class="pill">${wk} de 7 dias</span></div><div class="week">${days.map(d=>`<div><i class="${list.some(s=>s.date===d)?'on':''} ${d===today()?'today':''}"></i>${'DSTQQSS'[dateOf(d).getDay()]} ${d.slice(8)}</div>`).join('')}</div></div>
+  <div class="card"><div class="row between"><h3>Frequência da semana</h3><span class="pill">${wk} de 7 dias</span></div><div class="week">${days.map(d=>`<div><i class="${list.some(s=>s.date===d)?'on':''} ${kd.has(d)?'cd':''} ${d===today()?'today':''}" aria-label="${list.some(s=>s.date===d)?'musculação':''}${list.some(s=>s.date===d)&&kd.has(d)?' e ':''}${kd.has(d)?'cardio':''}"></i>${'DSTQQSS'[dateOf(d).getDay()]} ${d.slice(8)}</div>`).join('')}</div><p class="muted wkleg"><i class="lg m"></i>Musculação <i class="lg k"></i>Cardio <i class="lg mk"></i>Os dois</p></div>
   <div class="card"><h3>Último treino</h3>${last?`<button class="item" data-act="session" data-id="${last.id}"><span class="letter">${esc(last.letter||'✓')}</span><span class="grow"><b>${esc(last.workoutName)}</b><br><span class="muted">${br(last.date)} · ${dur(last.durationSec)} · ${countEx(performed(last).length)}</span></span></button>`:'<p class="muted">Nenhum treino registrado ainda.</p>'}</div>
   <div class="card"><h3>Evolução das cargas</h3>${evo.length?evo.map(x=>`<button class="item" data-act="exHist" data-id="${x.e.exId}"><span class="grow">${esc(x.e.name)}</span><span class="muted">${wt(x.from)} → <b>${wt(x.to)}</b></span></button>`).join(''):'<p class="muted">Aparece depois de repetir um exercício em dois treinos.</p>'}</div>
   <div class="card"><h3>Recordes recentes</h3>${prs.length?prs.map(p=>`<div class="item"><span class="grow">${esc(p.name)}<br><span class="muted">${br(p.date)}</span></span><span class="pill">${esc(p.text)}</span></div>`).join(''):'<p class="muted">Seus novos recordes aparecem aqui.</p>'}</div>

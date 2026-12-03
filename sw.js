@@ -1,5 +1,5 @@
 /* Emy.fit: guarda o aplicativo no aparelho para funcionar sem internet */
-const CACHE='mfit-app-d26f752f0c',FONTS='mfit-fonts';
+const CACHE='mfit-app-da39ad26d7',FONTS='mfit-fonts';
 const FILES=['./','./manifest.webmanifest','./pdf-lib.min.js','./icon-192.png','./icon-512.png','./icon-maskable-512.png','./apple-touch-icon.png'];
 const FONT_CSS='https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap';
 async function cacheFonts(){
